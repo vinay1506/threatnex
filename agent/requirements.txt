@@ -1,0 +1,6 @@
+# THREATNEX — Endpoint Agent dependencies (Phase 2)
+# Lightweight: watchdog + hashlib + httpx only. No Redis, no Kafka.
+
+watchdog==6.0.0
+httpx==0.27.2
+pydantic-settings==2.4.0
